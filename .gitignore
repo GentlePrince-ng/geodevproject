@@ -47,3 +47,7 @@ qgis/*.qgd
 # there with ./data/... datasources, which breaks when moved. The real
 # project is qgis/snt.qgz; any .qgz at the root is a stale copy.
 /*.qgz
+
+# Week 13 batch outputs: rebuilt by the scripts in seconds
+data/processed/lga_points/
+data/processed/state_facility_counts/

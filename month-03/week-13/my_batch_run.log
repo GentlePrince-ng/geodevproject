@@ -1,0 +1,129 @@
+2026-11-29 11:23:02,497 WARNING abia.csv: 33 points fall outside Abia, not counted
+2026-11-29 11:23:02,497 INFO Counted abia.csv: 1485 facilities in 17 LGAs of Abia
+2026-11-29 11:23:02,620 WARNING adamawa.csv: 22 points fall outside Adamawa, not counted
+2026-11-29 11:23:02,622 INFO Counted adamawa.csv: 1563 facilities in 21 LGAs of Adamawa
+2026-11-29 11:23:02,734 WARNING bauchi.csv: 68 points fall outside Bauchi, not counted
+2026-11-29 11:23:02,734 INFO Counted bauchi.csv: 1554 facilities in 20 LGAs of Bauchi
+2026-11-29 11:23:02,852 WARNING bayelsa.csv: 7 points fall outside Bayelsa, not counted
+2026-11-29 11:23:02,852 INFO Counted bayelsa.csv: 452 facilities in 8 LGAs of Bayelsa
+2026-11-29 11:23:02,961 WARNING borno.csv: 13 points fall outside Borno, not counted
+2026-11-29 11:23:02,961 INFO Counted borno.csv: 897 facilities in 27 LGAs of Borno
+2026-11-29 11:23:02,976 ERROR Failed on broken_empty.csv: the file has headings but no facilities
+2026-11-29 11:23:03,020 ERROR Failed on broken_swapped_kano.csv: 1858 of 1858 points (100%) fall outside Kano: check whether latitude and longitude are swapped
+2026-11-29 11:23:03,151 WARNING delta.csv: 8 points fall outside Delta, not counted
+2026-11-29 11:23:03,151 INFO Counted delta.csv: 1132 facilities in 25 LGAs of Delta
+2026-11-29 11:23:03,281 WARNING enugu.csv: 18 points fall outside Enugu, not counted
+2026-11-29 11:23:03,281 INFO Counted enugu.csv: 1585 facilities in 17 LGAs of Enugu
+2026-11-29 11:23:03,313 ERROR Failed on fct_abuja.csv: 37 of 685 points (5%) fall outside Federal Capital Territory: check whether latitude and longitude are swapped
+2026-11-29 11:23:03,429 WARNING gombe.csv: 9 points fall outside Gombe, not counted
+2026-11-29 11:23:03,429 INFO Counted gombe.csv: 1127 facilities in 11 LGAs of Gombe
+2026-11-29 11:23:03,528 WARNING jigawa.csv: 30 points fall outside Jigawa, not counted
+2026-11-29 11:23:03,528 INFO Counted jigawa.csv: 999 facilities in 27 LGAs of Jigawa
+2026-11-29 11:23:03,641 WARNING kaduna.csv: 65 points fall outside Kaduna, not counted
+2026-11-29 11:23:03,641 INFO Counted kaduna.csv: 1684 facilities in 23 LGAs of Kaduna
+2026-11-29 11:23:03,760 WARNING kano.csv: 16 points fall outside Kano, not counted
+2026-11-29 11:23:03,760 INFO Counted kano.csv: 1842 facilities in 44 LGAs of Kano
+2026-11-29 11:23:03,891 WARNING katsina.csv: 29 points fall outside Katsina, not counted
+2026-11-29 11:23:03,891 INFO Counted katsina.csv: 2609 facilities in 34 LGAs of Katsina
+2026-11-29 11:23:04,018 WARNING kebbi.csv: 36 points fall outside Kebbi, not counted
+2026-11-29 11:23:04,018 INFO Counted kebbi.csv: 1263 facilities in 21 LGAs of Kebbi
+2026-11-29 11:23:04,133 WARNING kogi.csv: 35 points fall outside Kogi, not counted
+2026-11-29 11:23:04,133 INFO Counted kogi.csv: 1841 facilities in 21 LGAs of Kogi
+2026-11-29 11:23:04,253 WARNING kwara.csv: 13 points fall outside Kwara, not counted
+2026-11-29 11:23:04,254 INFO Counted kwara.csv: 1183 facilities in 16 LGAs of Kwara
+2026-11-29 11:23:04,394 WARNING nasarawa.csv: 22 points fall outside Nasarawa, not counted
+2026-11-29 11:23:04,394 INFO Counted nasarawa.csv: 1321 facilities in 13 LGAs of Nasarawa
+2026-11-29 11:23:04,509 WARNING niger.csv: 43 points fall outside Niger, not counted
+2026-11-29 11:23:04,509 INFO Counted niger.csv: 2635 facilities in 25 LGAs of Niger
+2026-11-29 11:23:04,649 WARNING ogun.csv: 51 points fall outside Ogun, not counted
+2026-11-29 11:23:04,649 INFO Counted ogun.csv: 2032 facilities in 20 LGAs of Ogun
+2026-11-29 11:23:04,862 WARNING osun.csv: 39 points fall outside Osun, not counted
+2026-11-29 11:23:04,862 INFO Counted osun.csv: 1856 facilities in 30 LGAs of Osun
+2026-11-29 11:23:05,029 WARNING oyo.csv: 31 points fall outside Oyo, not counted
+2026-11-29 11:23:05,029 INFO Counted oyo.csv: 2367 facilities in 33 LGAs of Oyo
+2026-11-29 11:23:05,188 WARNING sokoto.csv: 8 points fall outside Sokoto, not counted
+2026-11-29 11:23:05,188 INFO Counted sokoto.csv: 1165 facilities in 23 LGAs of Sokoto
+2026-11-29 11:23:05,442 WARNING yobe.csv: 22 points fall outside Yobe, not counted
+2026-11-29 11:23:05,442 INFO Counted yobe.csv: 727 facilities in 17 LGAs of Yobe
+2026-11-29 11:23:05,586 WARNING zamfara.csv: 20 points fall outside Zamfara, not counted
+2026-11-29 11:23:05,586 INFO Counted zamfara.csv: 1132 facilities in 14 LGAs of Zamfara
+2026-11-29 11:23:05,598 INFO Finished 26 files in 3.3 seconds: {'done': 23, 'failed': 3}
+2026-11-29 11:23:47,036 INFO Skipping abia.csv, output already exists
+2026-11-29 11:23:47,036 INFO Skipping adamawa.csv, output already exists
+2026-11-29 11:23:47,040 INFO Skipping bauchi.csv, output already exists
+2026-11-29 11:23:47,040 INFO Skipping bayelsa.csv, output already exists
+2026-11-29 11:23:47,040 INFO Skipping borno.csv, output already exists
+2026-11-29 11:23:47,041 ERROR Failed on broken_empty.csv: the file has headings but no facilities
+2026-11-29 11:23:47,130 ERROR Failed on broken_swapped_kano.csv: 1858 of 1858 points (100.0%) lie more than 10 km outside Kano; latitude and longitude look swapped (swapping puts 99% inside)
+2026-11-29 11:23:47,131 INFO Skipping delta.csv, output already exists
+2026-11-29 11:23:47,131 INFO Skipping enugu.csv, output already exists
+2026-11-29 11:23:47,229 WARNING fct_abuja.csv: 35 points within 10 km of Federal Capital Territory's border and 2 further out, not counted
+2026-11-29 11:23:47,229 INFO Counted fct_abuja.csv: 648 facilities in 6 LGAs of Federal Capital Territory
+2026-11-29 11:23:47,229 INFO Skipping gombe.csv, output already exists
+2026-11-29 11:23:47,229 INFO Skipping jigawa.csv, output already exists
+2026-11-29 11:23:47,229 INFO Skipping kaduna.csv, output already exists
+2026-11-29 11:23:47,229 INFO Skipping kano.csv, output already exists
+2026-11-29 11:23:47,229 INFO Skipping katsina.csv, output already exists
+2026-11-29 11:23:47,229 INFO Skipping kebbi.csv, output already exists
+2026-11-29 11:23:47,229 INFO Skipping kogi.csv, output already exists
+2026-11-29 11:23:47,229 INFO Skipping kwara.csv, output already exists
+2026-11-29 11:23:47,229 INFO Skipping nasarawa.csv, output already exists
+2026-11-29 11:23:47,229 INFO Skipping niger.csv, output already exists
+2026-11-29 11:23:47,229 INFO Skipping ogun.csv, output already exists
+2026-11-29 11:23:47,230 INFO Skipping osun.csv, output already exists
+2026-11-29 11:23:47,230 INFO Skipping oyo.csv, output already exists
+2026-11-29 11:23:47,230 INFO Skipping sokoto.csv, output already exists
+2026-11-29 11:23:47,230 INFO Skipping yobe.csv, output already exists
+2026-11-29 11:23:47,230 INFO Skipping zamfara.csv, output already exists
+2026-11-29 11:23:47,236 INFO Finished 26 files in 0.3 seconds: {'skipped': 23, 'failed': 2, 'done': 1}
+2026-11-29 11:23:55,028 WARNING abia.csv: 32 points within 10 km of Abia's border and 1 further out, not counted
+2026-11-29 11:23:55,028 INFO Counted abia.csv: 1485 facilities in 17 LGAs of Abia
+2026-11-29 11:23:55,114 WARNING adamawa.csv: 22 points within 10 km of Adamawa's border and 0 further out, not counted
+2026-11-29 11:23:55,115 INFO Counted adamawa.csv: 1563 facilities in 21 LGAs of Adamawa
+2026-11-29 11:23:55,202 WARNING bauchi.csv: 39 points within 10 km of Bauchi's border and 29 further out, not counted
+2026-11-29 11:23:55,202 INFO Counted bauchi.csv: 1554 facilities in 20 LGAs of Bauchi
+2026-11-29 11:23:55,291 WARNING bayelsa.csv: 3 points within 10 km of Bayelsa's border and 4 further out, not counted
+2026-11-29 11:23:55,291 INFO Counted bayelsa.csv: 452 facilities in 8 LGAs of Bayelsa
+2026-11-29 11:23:55,386 WARNING borno.csv: 13 points within 10 km of Borno's border and 0 further out, not counted
+2026-11-29 11:23:55,386 INFO Counted borno.csv: 897 facilities in 27 LGAs of Borno
+2026-11-29 11:23:55,386 ERROR Failed on broken_empty.csv: the file has headings but no facilities
+2026-11-29 11:23:55,434 ERROR Failed on broken_swapped_kano.csv: 1858 of 1858 points (100.0%) lie more than 10 km outside Kano; latitude and longitude look swapped (swapping puts 99% inside)
+2026-11-29 11:23:55,513 WARNING delta.csv: 7 points within 10 km of Delta's border and 1 further out, not counted
+2026-11-29 11:23:55,526 INFO Counted delta.csv: 1132 facilities in 25 LGAs of Delta
+2026-11-29 11:23:55,611 WARNING enugu.csv: 12 points within 10 km of Enugu's border and 6 further out, not counted
+2026-11-29 11:23:55,611 INFO Counted enugu.csv: 1585 facilities in 17 LGAs of Enugu
+2026-11-29 11:23:55,693 WARNING fct_abuja.csv: 35 points within 10 km of Federal Capital Territory's border and 2 further out, not counted
+2026-11-29 11:23:55,693 INFO Counted fct_abuja.csv: 648 facilities in 6 LGAs of Federal Capital Territory
+2026-11-29 11:23:55,761 WARNING gombe.csv: 3 points within 10 km of Gombe's border and 6 further out, not counted
+2026-11-29 11:23:55,761 INFO Counted gombe.csv: 1127 facilities in 11 LGAs of Gombe
+2026-11-29 11:23:55,855 WARNING jigawa.csv: 27 points within 10 km of Jigawa's border and 3 further out, not counted
+2026-11-29 11:23:55,855 INFO Counted jigawa.csv: 999 facilities in 27 LGAs of Jigawa
+2026-11-29 11:23:55,951 WARNING kaduna.csv: 46 points within 10 km of Kaduna's border and 19 further out, not counted
+2026-11-29 11:23:55,951 INFO Counted kaduna.csv: 1684 facilities in 23 LGAs of Kaduna
+2026-11-29 11:23:56,062 WARNING kano.csv: 15 points within 10 km of Kano's border and 1 further out, not counted
+2026-11-29 11:23:56,062 INFO Counted kano.csv: 1842 facilities in 44 LGAs of Kano
+2026-11-29 11:23:56,166 WARNING katsina.csv: 24 points within 10 km of Katsina's border and 5 further out, not counted
+2026-11-29 11:23:56,166 INFO Counted katsina.csv: 2609 facilities in 34 LGAs of Katsina
+2026-11-29 11:23:56,239 WARNING kebbi.csv: 30 points within 10 km of Kebbi's border and 6 further out, not counted
+2026-11-29 11:23:56,239 INFO Counted kebbi.csv: 1263 facilities in 21 LGAs of Kebbi
+2026-11-29 11:23:56,335 WARNING kogi.csv: 20 points within 10 km of Kogi's border and 15 further out, not counted
+2026-11-29 11:23:56,335 INFO Counted kogi.csv: 1841 facilities in 21 LGAs of Kogi
+2026-11-29 11:23:56,424 WARNING kwara.csv: 4 points within 10 km of Kwara's border and 9 further out, not counted
+2026-11-29 11:23:56,424 INFO Counted kwara.csv: 1183 facilities in 16 LGAs of Kwara
+2026-11-29 11:23:56,504 WARNING nasarawa.csv: 20 points within 10 km of Nasarawa's border and 2 further out, not counted
+2026-11-29 11:23:56,504 INFO Counted nasarawa.csv: 1321 facilities in 13 LGAs of Nasarawa
+2026-11-29 11:23:56,595 WARNING niger.csv: 17 points within 10 km of Niger's border and 26 further out, not counted
+2026-11-29 11:23:56,595 INFO Counted niger.csv: 2635 facilities in 25 LGAs of Niger
+2026-11-29 11:23:56,692 WARNING ogun.csv: 49 points within 10 km of Ogun's border and 2 further out, not counted
+2026-11-29 11:23:56,692 INFO Counted ogun.csv: 2032 facilities in 20 LGAs of Ogun
+2026-11-29 11:23:56,770 WARNING osun.csv: 36 points within 10 km of Osun's border and 3 further out, not counted
+2026-11-29 11:23:56,770 INFO Counted osun.csv: 1856 facilities in 30 LGAs of Osun
+2026-11-29 11:23:56,866 WARNING oyo.csv: 25 points within 10 km of Oyo's border and 6 further out, not counted
+2026-11-29 11:23:56,866 INFO Counted oyo.csv: 2367 facilities in 33 LGAs of Oyo
+2026-11-29 11:23:56,955 WARNING sokoto.csv: 5 points within 10 km of Sokoto's border and 3 further out, not counted
+2026-11-29 11:23:56,955 INFO Counted sokoto.csv: 1165 facilities in 23 LGAs of Sokoto
+2026-11-29 11:23:57,041 WARNING yobe.csv: 20 points within 10 km of Yobe's border and 2 further out, not counted
+2026-11-29 11:23:57,041 INFO Counted yobe.csv: 727 facilities in 17 LGAs of Yobe
+2026-11-29 11:23:57,197 WARNING zamfara.csv: 17 points within 10 km of Zamfara's border and 3 further out, not counted
+2026-11-29 11:23:57,197 INFO Counted zamfara.csv: 1132 facilities in 14 LGAs of Zamfara
+2026-11-29 11:23:57,205 INFO Finished 26 files in 2.4 seconds: {'done': 24, 'failed': 2}
